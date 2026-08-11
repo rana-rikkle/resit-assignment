@@ -1,0 +1,10 @@
+Account Number: A4
+Frequency Rating: 3
+Amount Rating: 4739
+Location Rating: 4
+Time Rating: 8
+Composite Rating: 55
+Risk Level: 0
+Risk Title: Risk-148
+Action To Take: Action-811
+
